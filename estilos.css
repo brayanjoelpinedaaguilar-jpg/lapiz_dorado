@@ -1,0 +1,401 @@
+/* ==========================================================================
+   ESTILOS — PAPELERÍA EL LÁPIZ DORADO
+   Hoja de estilos sencilla y unificada
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. BASE
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+    background-color: #f5f7fa;
+}
+
+h1, h2, h3 {
+    color: #17395c;
+    margin-top: 0;
+}
+
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.1rem; }
+
+p { margin: 8px 0; }
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+a {
+    color: #2a6db0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   2. HEADER Y NAVEGACIÓN
+   -------------------------------------------------------------------------- */
+header {
+    background-color: #722704;
+    color: #fff;
+    text-align: center;
+    padding: 20px 15px;
+    border-bottom: 3px solid #5a1e03;
+}
+
+header h1 {
+    color: #fff;
+    margin: 0 0 5px;
+    font-size: 2rem;
+}
+
+.tagline {
+    color: #f1e7e7;
+    font-style: italic;
+    margin: 0 0 15px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+header nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    color: #fff;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+header nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    text-decoration: none;
+}
+
+header nav a.activo {
+    background: #fff;
+    color: #722704;
+    border-color: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   3. CONTENIDO PRINCIPAL
+   -------------------------------------------------------------------------- */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 15px 40px;
+}
+
+section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   4. TARJETAS DE RESUMEN (index.html)
+   -------------------------------------------------------------------------- */
+.tarjetas-resumen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.tarjeta {
+    background: #fff;
+    border-left: 5px solid #6d9bc9;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta h3 {
+    margin: 0 0 6px;
+    font-size: 0.9rem;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.tarjeta .valor {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #17395c;
+    margin: 0;
+}
+
+.tarjeta.alerta { border-left-color: #e67e22; }
+.tarjeta.peligro { border-left-color: #c0392b; }
+
+/* --------------------------------------------------------------------------
+   5. BARRA DE HERRAMIENTAS (productos.html)
+   -------------------------------------------------------------------------- */
+.barra-herramientas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.barra-herramientas input,
+.barra-herramientas select {
+    flex: 1 1 200px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* --------------------------------------------------------------------------
+   6. BOTONES
+   -------------------------------------------------------------------------- */
+.btn-primario,
+.btn-secundario {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primario {
+    background: #6d9bc9;
+    color: #fff;
+}
+
+.btn-primario:hover {
+    background: #5580ad;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-secundario {
+    background: #eee;
+    color: #333;
+}
+
+.btn-secundario:hover {
+    background: #ddd;
+    color: #333;
+    text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   7. TABLAS
+   -------------------------------------------------------------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #d9e2ec;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 0.92rem;
+}
+
+th {
+    background: #17395c;
+    color: #fff;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+tbody tr:hover {
+    background: #eef4fb;
+}
+
+/* Filas de estado */
+tr.stock-bajo { background: #fff8ec; }
+tr.stock-agotado { background: #fdecea; }
+
+/* --------------------------------------------------------------------------
+   8. BADGES DE ESTADO
+   -------------------------------------------------------------------------- */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.badge-ok { background: #e6f5ed; color: #125539; }
+.badge-bajo { background: #fff0d4; color: #8a5a00; }
+.badge-agotado { background: #ffe0dc; color: #842b20; }
+
+/* --------------------------------------------------------------------------
+   9. FORMULARIOS
+   -------------------------------------------------------------------------- */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #17395c;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 9px 11px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #6d9bc9;
+    box-shadow: 0 0 0 3px rgba(109, 155, 201, 0.2);
+}
+
+form button[type="submit"] {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #6d9bc9;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    background: #5580ad;
+}
+
+/* --------------------------------------------------------------------------
+   10. MENSAJES (conexión, éxito, error, aviso)
+   -------------------------------------------------------------------------- */
+.mensaje {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border-left: 5px solid #6d9bc9;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.mensaje h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.conexion-ok {
+    border-left-color: #27ae60;
+    background: #eafaf1;
+    color: #125539;
+}
+
+.conexion-error {
+    border-left-color: #c0392b;
+    background: #fdecea;
+    color: #842b20;
+}
+
+.conexion-aviso {
+    border-left-color: #e67e22;
+    background: #fff8ec;
+    color: #8a5a00;
+}
+
+.pedido-exito {
+    background: #e6f5ed;
+    color: #125539;
+    padding: 12px 16px;
+    border-left: 5px solid #27ae60;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+.pedido-error {
+    background: #fff0eb;
+    color: #842b20;
+    padding: 12px 16px;
+    border-left: 5px solid #c0392b;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+/* --------------------------------------------------------------------------
+   11. PIE DE PÁGINA
+   -------------------------------------------------------------------------- */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+   12. RESPONSIVE
+   -------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+    header h1 { font-size: 1.5rem; }
+
+    header nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .barra-herramientas {
+        flex-direction: column;
+    }
+
+    .tarjeta .valor { font-size: 1.4rem; }
+
+    table { font-size: 0.82rem; }
+    th, td { padding: 6px; }
+}

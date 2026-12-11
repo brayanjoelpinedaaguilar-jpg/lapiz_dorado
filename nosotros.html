@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | Bibliomania</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Lapiz Dorado</h1>
+        <p class="tagline">encuentra tu libro</p>
+       <nav>
+      <a href="index.php" class="activo">Inicio</a>
+      <a href="productos.php">Productos</a>
+      <a href="categorias.php">Categorías</a>
+      <a href="nosotros.html">Nosotros</a>
+    </nav>
+    </header>
+
+    <main>
+        <section id="nosotros">
+            <h2>Contáctanos</h2>
+            <p>Somos una biblioteca que tiene un libro para ti.</p>
+            <ul>
+                <li>Estamos ubicados en la Plaza Vasco de Quiroga.</li>
+                <li>Nuestro número: 434-167-0000</li>
+                <li>Nuestro Correo: bibliomania@gmail.com</li>
+                <li>Abrimos de 9 am a 8 pm, de lunes a domingo</li>
+            </ul>
+
+            <h3>Solicita información</h3>
+            <form>
+                <fieldset>
+                    <legend>Datos de contacto</legend>
+                   
+                    <label for="fname">Nombre:</label>
+                    <input type="text" id="fname" name="fname" required><br><br>
+
+                    <label for="lname">Apellidos:</label>
+                    <input type="text" id="lname" name="lname" required><br><br>
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+52 434 123 4567"><br><br>
+
+                    <label for="motivo">Motivo de contacto:</label>
+                    <select id="motivo" name="motivo" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="disponibilidad">Disponibilidad</option>
+                        <option value="consulta">Consulta</option>
+                        <option value="queja">Queja</option>
+                        <option value="otro">Otro</option>
+                    </select><br><br>
+
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea><br><br>
+
+                    <button type="submit">Enviar solicitud</button>
+                    <button type="reset">Limpiar formulario</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todos derechos reservados</p>
+    </footer>
+
+</body>
+</html>
